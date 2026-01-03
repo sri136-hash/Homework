@@ -1,0 +1,7 @@
+num1=int(input("Enter a number:"))
+power=int(input("Enter the power:"))
+result=1
+for i in range(power):
+    result=result*num1
+
+print("The power of",num1,"and",power,"is",result)
